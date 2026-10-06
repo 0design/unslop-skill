@@ -9,8 +9,8 @@ Plugin releases and public canon versions. Rule texts are generated from
 First release of the unslop plugin from this repository.
 
 - Plugin and package version `1.0.0` (was `0.1.0`).
-- Plugin author and marketplace owner: "Oleg.Design" (https://oleg.design). The
-  copyright holder in `LICENSE` is unchanged.
+- Author in `plugin.json` and `package.json`, and marketplace owner: "Oleg.Design"
+  (https://oleg.design). The copyright holder in `LICENSE` is unchanged.
 - Repository: https://github.com/0design/unslop-skill; the install commands in `README.md`
   add the marketplace from it.
 - Contents: the `audit` skill (`/unslop:audit`), the detector, the canon client, the
@@ -19,14 +19,14 @@ First release of the unslop plugin from this repository.
   health check reports that same version.
 - Rule texts keep the attribution "UNSLOP by Oleg.Design".
 
-## public-2026.10.04-12 (candidate, not published)
+## public-2026.10.04-12 (published 2026-10-05)
 
-Base: `public-2026.10.02-2`, the last version the MCP endpoint served. The intermediate
+Base: `public-2026.10.02-2`, the version the MCP endpoint served before this one. The intermediate
 candidates `public-2026.10.04-1` (attribution change only) and `public-2026.10.04-2`,
 `-3`, `-4`, `-5`, `-6`, `-7`, `-8`, `-9`, `-10` and `-11` (drafts of this release) were never shipped; this version
 supersedes them. The generator refuses to rewrite an existing version with different
-content, so each corrected candidate takes the next number. The endpoint keeps serving
-`public-2026.10.02-2` until a separate update.
+content, so each corrected candidate takes the next number. Since 2026-10-05 the MCP
+endpoint serves this version; its health check reports `public-2026.10.04-12`.
 
 **Wording status.** All rule texts and the four class definitions in this version are
 owner-approved. US-001, US-003 to US-008 and US-010 keep the wording approved on

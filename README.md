@@ -11,7 +11,7 @@ This repository contains four parts:
 | Detector | `scripts/detect.mjs`, `scripts/rules/` | Deterministic checks over CSS and markup, no network |
 | Canon client | `scripts/canon-route.mjs`, `scripts/lib/` | Reads the rule canon over MCP and checks its checksums |
 
-The public rule texts are in `canon/public/` (source) and `canon/public-generated/` (the files the MCP server serves; the endpoint can lag behind this tree by a version).
+The public rule texts are in `canon/public/` (source) and `canon/public-generated/` (the files the MCP server serves; the endpoint serves `public-2026.10.04-12`, the version in this tree).
 
 ## Install
 

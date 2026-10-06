@@ -5,7 +5,7 @@
   "description": "Audit skill for the tells of AI-generated UI: a deterministic detector plus a rule canon read over MCP.",
   "type": "module",
   "license": "(MIT AND CC-BY-4.0)",
-  "author": "Oleg Kukharuk",
+  "author": "Oleg.Design",
   "engines": {
     "node": ">=20"
   },
